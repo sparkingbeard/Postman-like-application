@@ -1,0 +1,14 @@
+@font-face {
+    font-family: 'Inter';
+    src: url('./Inter_18pt-Regular.ttf') format('truetype');
+    /* font-weight: 400;
+    font-style: normal; */
+}
+@font-face {
+    font-family: 'Degular';
+    /* src: url('./fonnts.com-DegularDisplayDemo-Black.otf') format('truetype'); */
+    src: url('./fonnts.com-DegularDisplayDemo-Bold.otf') format('truetype');
+    /* src: url('./fonnts.com-DegularDisplayDemo-Semibold.otf') format('truetype'); */
+    /* font-weight: 400;
+    font-style: normal; */
+}
